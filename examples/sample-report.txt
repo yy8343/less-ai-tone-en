@@ -1,0 +1,32 @@
+lines scored: 8 | flagged: 6
+  delve-filler: 5
+  that-those-opener: 2
+  its-not-just: 1
+  cheer-opener: 1
+  quote-bridge: 1
+  hollow-transition: 1
+  triple-parallel: 1
+
+L1: the radiator clanked at 6am again, third day in a row
+  [F] that/those/the opener (watch: batch-level overuse is the tell, one instance is fine): "the" — No fix per instance. Flag only when a batch repeats it.
+
+L2: It's not just a tool, it's a game changer for your workflow
+  [A] it's not just X, it's Y: "It's not just a tool, it's" — Same family as not-X-but-Y. State Y plainly.
+  [B] stock AI filler word: "game changer" — Swap for a concrete word, or cut. These words are seasoning-shaped air.
+
+L3: Great question! this is so true
+  [B] generic cheer opener: "Great question" — Open on a specific detail from the other post instead of a stock cheer.
+
+L4: the part about the landlord keeping the deposit is the part that got me
+  [F] that/those/the opener (watch: batch-level overuse is the tell, one instance is fine): "the" — No fix per instance. Flag only when a batch repeats it.
+  [B] quote-bridge frame ('the part about…', '…is the best part'): "the part about" — React to the detail itself; do not frame it as a part.
+
+L6: in today's fast-paced world, we delve into the vibrant landscape of remote work
+  [B] stock AI filler word: "in today's fast-paced world" — Swap for a concrete word, or cut. These words are seasoning-shaped air.
+  [B] stock AI filler word: "delve" — Swap for a concrete word, or cut. These words are seasoning-shaped air.
+  [B] stock AI filler word: "vibrant" — Swap for a concrete word, or cut. These words are seasoning-shaped air.
+  [B] stock AI filler word: "landscape" — Swap for a concrete word, or cut. These words are seasoning-shaped air.
+
+L7: Moreover, the report shows growth, balance, and harmony across teams
+  [B] hollow transition opener: "Moreover" — Short-form text does not need signposts. Start with the thing itself.
+  [F] possible tricolon (X, Y, and Z): "growth, balance, and harmony" — Watch item: fine when the three items are concrete; a tell when they are abstract nouns.
