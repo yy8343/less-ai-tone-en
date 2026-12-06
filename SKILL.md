@@ -40,16 +40,19 @@ Grades: A = mechanical pattern, propose fix by default. B = strong
 short-form tell, propose fix with the located example. F = fingerprint /
 watch item, report only (batch-level repetition is what makes F items real).
 
-Catalog (v1): not-X-but-Y and it's-not-just families, em dash, stock filler
+Catalog (v2, 2026-12-06): not-X-but-Y and it's-not-just families, em dash, stock filler
 lexicon (delve, tapestry, landscape, testament to, in today's fast-paced
 world…), hollow transition openers, generic cheer openers, quote-bridge
-frames ("the part about…", "…is the best part"), summary/toast tails,
+frames ("the part about…", "…is the best part") and their variants
+("is the … kind of", "is the part that …" — watch only), tbh tails
+(watch only), honestly repetition (watch only), summary/toast tails,
 tricolon candidates, intensifier stacking, that/those openers (watch only).
 
 ## Layer 2 — semantic pass
 
 Judge candidates against `references/semantic-criteria-en.md`: skeleton
-reuse across a batch, hollow agreement, abstract tricolons, uniform rhythm.
+reuse across a batch, hollow agreement, abstract tricolons, uniform rhythm,
+closing-verdict tails ("that's…" / "says it all" families, batch check).
 Closed labels only; unsure → fallback label; keep the per-item record.
 
 ## Example house integration (one team's style rules, on top of detection)
@@ -72,3 +75,23 @@ treat it as an example to adapt, not as part of the method:
 - Published as an open adaptation under the original's CC BY-NC 4.0 terms,
   with attribution (see README). It is not the original skill and its counts
   are not comparable to the Chinese version's.
+
+## Changelog
+
+- 2026-12-06 — Daily update from 2026-12-06 production evidence (QA ledger
+  item-61 families; EN199/EN202/EN204/EN211/EN218, MU293/MU296/MU298/MU300/
+  MU324): (1) script +F `tbh-tail` — EN211 batch, 4/6 replies end in "tbh";
+  (2) script +F `honestly-repeat` — family count 11, team now caps honestly
+  at ≤1/batch; (3) script +F `quote-bridge-variant` ("is the … kind of" /
+  "is the part that …") — "is the best kind of partner" (EN204) +
+  "is the kind of stat that ends arguments by itself" (EN218, family #13) +
+  "is the part that hits hardest" (MU324, frame family #9); (4) semantic
+  criteria §5 closing-verdict tails — "that's…" tail ×5 and
+  "says it all / says everything / tells you everything" ×4, both QA
+  observation families, judged at batch level only; precision exclusions
+  added (comparative "says more than…", subject "part is what makes",
+  "the kind of thing" without "is", mid-sentence "that's because…",
+  adjective "honest"). Not added, watched only: "caught my eye" (family 2,
+  ordinary idiom), "would be the … part" (1 instance), "lol" tail (2 in
+  EN211, too common in human text). Chinese-line families ("你这儿",
+  路过桥, 到访宣告) are out of scope for this English skill.

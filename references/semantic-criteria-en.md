@@ -38,6 +38,28 @@ summary sentence at the end read as machine-made.
 - Fix: report only unless the author asks. Do not manufacture randomness;
   suggest merging or splitting one sentence at the real emphasis point.
 
+## 5. Closing-verdict tails (batch check)
+A reply that ends on a verdict about the detail instead of the detail
+itself. One instance is ordinary speech — judge only when a batch repeats
+the same tail shape.
+- Label: `thats-tail-repeat` when ≥3 replies in a batch of ≤10 end on a
+  "that's…" verdict ("that's the good side of this app", "that's backwards",
+  "that's how bad it's gotten", "thats a saturday combo done right",
+  "that's the part that actually matters" — 5 instances 2026-12-06,
+  first 3 in one batch, QA observation family, not a case).
+  Fix: end on the detail; cut the verdict.
+- Label: `says-everything-repeat` when ≥2 replies in a batch repeat the
+  "X says it all / says everything / tells you everything" verdict
+  ("that crystal palace row in the table says everything about united
+  right now", "the smile says everything", "that tiri kuwinner chat at
+  19:57 says it all lol", "that gap tells you everything about how wild
+  those yearly swings really are" — 4 instances 2026-12-06, QA family
+  count 7, observation only).
+  Fix: say what was actually seen; cut the verdict.
+- The script layer does not count these tails: "that's…" and "says
+  everything" are everyday speech, and a regex would fire on genuine
+  human text. Count them here, by hand, per batch.
+
 ## Not tells (rejected rules — report at most, never edit for these alone)
 - Contractions, lowercase, small typos: human signals in our house style, keep.
 - One em dash in a long post: a fingerprint of some models, not a defect.
@@ -45,3 +67,11 @@ summary sentence at the end read as machine-made.
   not an AI-tone finding.)
 - Ending a post with a genuine question the author actually wants answered.
 - The word "just" by itself.
+- Comparative "says more than…" ("says more than any bio ever could") is
+  not the says-everything family; it compares, it does not verdict.
+- "part" as subject ("part is what makes…") is not the "is the … part"
+  frame; the frame needs "is the … part" in that order.
+- "the kind of thing" without "is" is not the "is the … kind of" variant.
+- Mid-sentence "that's because…" is not a closing "that's…" tail.
+- The adjective "honest" ("the only honest way") is not the adverb
+  "honestly"; only the adverb repeats as a tell.

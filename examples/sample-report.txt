@@ -3,6 +3,7 @@ lines scored: 8 | flagged: 6
   that-those-opener: 2
   its-not-just: 1
   cheer-opener: 1
+  quote-bridge-variant: 1
   quote-bridge: 1
   hollow-transition: 1
   triple-parallel: 1
@@ -19,6 +20,7 @@ L3: Great question! this is so true
 
 L4: the part about the landlord keeping the deposit is the part that got me
   [F] that/those/the opener (watch: batch-level overuse is the tell, one instance is fine): "the" — No fix per instance. Flag only when a batch repeats it.
+  [F] quote-bridge variant: 'is the … kind of' / 'is the part that …' (watch: batch-level repetition is the tell): "is the part that" — No fix per instance. Flag only when a batch repeats the frame.
   [B] quote-bridge frame ('the part about…', '…is the best part'): "the part about" — React to the detail itself; do not frame it as a part.
 
 L6: in today's fast-paced world, we delve into the vibrant landscape of remote work
