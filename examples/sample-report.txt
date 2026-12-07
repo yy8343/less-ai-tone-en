@@ -20,7 +20,7 @@ L3: Great question! this is so true
 
 L4: the part about the landlord keeping the deposit is the part that got me
   [F] that/those/the opener (watch: batch-level overuse is the tell, one instance is fine): "the" — No fix per instance. Flag only when a batch repeats it.
-  [F] quote-bridge variant: 'is the … kind of' / 'is the part that …' (watch: batch-level repetition is the tell): "is the part that" — No fix per instance. Flag only when a batch repeats the frame.
+  [F] quote-bridge variant: 'is/that's the … kind of' / 'is/that's the part (that) …' (watch: batch-level repetition is the tell): "is the part" — No fix per instance. Flag only when a batch repeats the frame. Counting rule (QA, 2026-12-07): 'that's the kind of' counts, is contracted; bare 'that kind of', 'its own kind of', plural 'kinds of' do not. 'is/thats the part' counts anywhere in the line, max 1 per batch; the relative 'that' may be elided ('thats the part nobody puts…').
   [B] quote-bridge frame ('the part about…', '…is the best part'): "the part about" — React to the detail itself; do not frame it as a part.
 
 L6: in today's fast-paced world, we delve into the vibrant landscape of remote work

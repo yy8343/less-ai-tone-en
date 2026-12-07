@@ -40,13 +40,14 @@ Grades: A = mechanical pattern, propose fix by default. B = strong
 short-form tell, propose fix with the located example. F = fingerprint /
 watch item, report only (batch-level repetition is what makes F items real).
 
-Catalog (v2, 2026-12-06): not-X-but-Y and it's-not-just families, em dash, stock filler
+Catalog (v3, 2026-12-07): not-X-but-Y and it's-not-just families, em dash, stock filler
 lexicon (delve, tapestry, landscape, testament to, in today's fast-paced
 world…), hollow transition openers, generic cheer openers, quote-bridge
 frames ("the part about…", "…is the best part") and their variants
-("is the … kind of", "is the part that …" — watch only), tbh tails
-(watch only), honestly repetition (watch only), summary/toast tails,
-tricolon candidates, intensifier stacking, that/those openers (watch only).
+("is/that's the … kind of", "is/thats the part that …" — watch only, incl.
+contracted forms), tbh tails (watch only), honestly repetition
+(watch only), summary/toast tails, tricolon candidates, intensifier
+stacking, that/those openers (watch only).
 
 ## Layer 2 — semantic pass
 
@@ -78,6 +79,27 @@ treat it as an example to adapt, not as part of the method:
 
 ## Changelog
 
+- 2026-12-07 — Daily update from 2026-12-07 production evidence (QA ledger
+  19,700–20,031; EN225–EN247, MU331–MU347, sweep batch 2, posts 249–253):
+  (1) script `quote-bridge-variant` now matches contracted forms —
+  "that's the kind of" (MU345 @LoX773, 1 of the batch's 3 kind-of cases)
+  and "thats the part that" (EN231 @Fayglow145) were missed by the old
+  regex; family counts now kind-of 17 (MU345 3 in one batch, highest
+  single-batch density, watch — ≥2 in the next batch opens a
+  short-phrase-block case, QA 19,939–19,940) and part-that 15 (core 9 +
+  variant 6, cap 1/batch incl. mid-sentence, main-dialogue ruling QA
+  19,724); (2) semantic criteria §6 new — quote-bridge variant families
+  with batch rules, examples and exclusions ("its own kind of healing",
+  "kinds of" plural, bare "that kind of", partitive "is the hardest part
+  of…", "that part alone", "is the exact cost"); (3) semantic §5 tallies
+  updated — that's-tail ×6 (+MU334 "and thats the boring part"),
+  says-everything ×9 (+MU334 "that nothing wey i never do for money line
+  says it all", +EN230 "and that obama shrug gif says it all"); position
+  rule added (mid-sentence "says everything" / "that's…" is not a closing
+  tail; "says a lot" is not family wording). No change: honestly 0 and
+  tbh tails 0 across all of today's batches; no new pattern reached the
+  ≥2-example bar. Chinese-line families ("再来看看" ×3, "刷到"桥,
+  "我在这儿" ×8) are out of scope for this English skill.
 - 2026-12-06 — Daily update from 2026-12-06 production evidence (QA ledger
   item-61 families; EN199/EN202/EN204/EN211/EN218, MU293/MU296/MU298/MU300/
   MU324): (1) script +F `tbh-tail` — EN211 batch, 4/6 replies end in "tbh";
