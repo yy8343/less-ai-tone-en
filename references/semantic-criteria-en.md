@@ -60,6 +60,15 @@ the same tail shape.
   MU334 @tedzcom_ "that nothing wey i never do for money line says
   it all", EN230 @CourageOFNow "and that obama shrug gif says it all").
   Fix: say what was actually seen; cut the verdict.
+  +1 on 2026-12-08, family now 12: EN251 @Ministerr "says
+  everything" (QA 20,100, observation only; the 9→11 step is QA's
+  running count, instances not itemized in this run's scope).
+  "says more about X than Y" is still not family wording — 3 more
+  instances on 2026-12-08, all ruled out: MU351 @icikiwir498078
+  "says more about the hands that raised you than any caption
+  could" (neighbor observation #1, QA 20,101), MU362 @0x_abd
+  "says more about sentiment than about the chart" (QA 20,349),
+  EN267 @natgurl_ (QA 20,354).
 - The script layer does not count these tails: "that's…" and "says
   everything" are everyday speech, and a regex would fire on genuine
   human text. Count them here, by hand, per batch.
@@ -76,26 +85,45 @@ Two frame families the script counts (grade F, watch only); judge the
 batch count here, against the QA rulings below. One instance is ordinary
 speech — the tell is repetition inside one batch.
 - Label: `is-the-kind-of-repeat` — "is / that's the … kind of …"
-  (family 17 as of 2026-12-07; MU345 put 3 in one batch, the highest
+  (family 22 as of 2026-12-08; MU345 put 3 in one batch, the highest
   single-batch density on record: @LoX773 "that's the kind of sunday
   that makes the slow start easy to forget", @HReagash "is the kind of
   advice that actually sticks", @mrtimo221476 "is the kind of upset
-  that makes a season"). Status: watch — if any line puts ≥2 in the
-  next batch, QA opens a short-phrase-block case.
-  Counting: "that's the kind of" counts (is contracted); bare "that
+  that makes a season"). Status: BANNED — the ≥2-in-a-batch rule
+  fired twice on 2026-12-08 (MU360 ×2, QA 20,247, main-dialogue
+  ruling; MU362 ×2, QA 20,349, ruling confirmed QA 20,320) and the
+  four offending replies went to the delete queue (user ruling
+  pending). New instances since 2026-12-07: MU353 @buildwithpb
+  "is exactly the kind of silent break" (17→18, single, no case);
+  MU360 @MouteiM36287 "sound like the kind of place" + @daisylusalita
+  "is the kind of ending" (18→20, phrase-block case); MU362
+  @Lucas_Nguyen686 "is exactly the kind of mismatch worth reporting
+  to the tax office before it turns into a bigger identity problem"
+  + @zan422 "is exactly the kind of hole that swallows a child's
+  future fund if you let it" (20→22, second phrase-block case).
+  Counting: "that's the kind of" counts (is contracted); "is exactly
+  the kind of" counts — the adverb intervenes (7 known instances:
+  4 historical, results 11630/12704/12754/13015, + MU353/MU362 ×2
+  on 2026-12-08; the script matches it since 2026-12-08); "sound
+  like the kind of" counts (MU360, 1 example — count by hand, the
+  script does not match it yet, pending a second example); bare "that
   kind of" without is does not. "its own kind of healing" (EN239
   @natalie87877981) and plural "very different kinds of bad news"
   (EN239 @Katakatahatiind) are not the form.
   Fix: rewrite the repeats so each reply starts from the specific
   detail it answers.
 - Label: `is-the-part-that-repeat` — "is / thats the part that …"
-  (family 15 as of 2026-12-07: core 9 + variant 6. The 6 variants:
+  (family 17 as of 2026-12-08: core 9 + variant 8. The 8 variants:
   EN227 @AmitNationlist "is the part that stings most", EN228
   @mafftopia "is the part that should worry everyone", MU334
   @ShetolIslam "is the part that makes…", EN229 @puppet0582 "is the
   part that actually makes it click", EN231 @Fayglow145 "thats the part
   nobody puts in their morning routine posts", EN231 @AGIDaedalus "is
-  the part that stings"). Cap: at most 1 per batch, counting
+  the part that stings", MU353 @Ifanyima "the clean house is the part
+  I'd happily give up a lie-in to keep" (15→16, that elided, QA
+  20,134), MU362 @HarrisDebo93039 "Drag is the part the render
+  skips" (16→17, that elided, QA 20,349) — both within the 1/batch
+  cap, no case.) Cap: at most 1 per batch, counting
   mid-sentence occurrences too (main-dialogue ruling, 2026-12-07,
   QA 19,724). The relative "that" may be elided ("thats the part
   nobody puts…") — still the form. Since the ruling, every batch's
@@ -119,6 +147,11 @@ speech — the tell is repetition inside one batch.
 - "part" as subject ("part is what makes…") is not the "is the … part"
   frame; the frame needs "is the … part" in that order.
 - "the kind of thing" without "is" is not the "is the … kind of" variant.
+- "makes the feed feel lighter" (MU364 @sonali99990, QA 20,409) is a
+  feed-effect evaluation, not an arrival announcement — do not count
+  it in the arrival-bridge analogy watch ("landed right at the top
+  of my feed", EN268 @_spectrexca, analogy observation #2, QA
+  20,391).
 - Mid-sentence "that's because…" is not a closing "that's…" tail.
 - The adjective "honest" ("the only honest way") is not the adverb
   "honestly"; only the adverb repeats as a tell.

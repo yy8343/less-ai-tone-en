@@ -40,14 +40,17 @@ Grades: A = mechanical pattern, propose fix by default. B = strong
 short-form tell, propose fix with the located example. F = fingerprint /
 watch item, report only (batch-level repetition is what makes F items real).
 
-Catalog (v3, 2026-12-07): not-X-but-Y and it's-not-just families, em dash, stock filler
+Catalog (v4, 2026-12-08): not-X-but-Y and it's-not-just families, em dash, stock filler
 lexicon (delve, tapestry, landscape, testament to, in today's fast-paced
 world…), hollow transition openers, generic cheer openers, quote-bridge
 frames ("the part about…", "…is the best part") and their variants
-("is/that's the … kind of", "is/thats the part that …" — watch only, incl.
-contracted forms), tbh tails (watch only), honestly repetition
+("is/that's the … kind of" incl. "is exactly the kind of" — script
+matches since 2026-12-08 — and "sound(s) like the … kind of", counted
+semantically only; "is/thats the part that …" — watch only, incl.
+contracted and that-elided forms), tbh tails (watch only), honestly repetition
 (watch only), summary/toast tails, tricolon candidates, intensifier
-stacking, that/those openers (watch only).
+stacking, that/those openers (watch only). The "is the … kind of" family
+is now BANNED (two phrase-block cases on 2026-12-08, MU360/MU362).
 
 ## Layer 2 — semantic pass
 
@@ -79,6 +82,42 @@ treat it as an example to adapt, not as part of the method:
 
 ## Changelog
 
+- 2026-12-08 — Daily update from 2026-12-08 production evidence (QA ledger
+  20,032–20,413; EN248–EN270, MU348–MU365, sweep 814 final 48, mentions
+  sweep 22/22, posts 259–260):
+  (1) script `quote-bridge-variant` now matches "is exactly the kind of"
+  — the old regex required "is the" adjacent, so it missed all 3 of
+  today's instances (MU353 @buildwithpb "is exactly the kind of silent
+  break", MU362 @Lucas_Nguyen686 "is exactly the kind of mismatch…",
+  @zan422 "is exactly the kind of hole…") plus 4 historical ones
+  (results 11630/12704/12754/13015); verified on today's samples
+  (quote-bridge-variant 3→6) and 11 regression checks, 0 failures;
+  sample-input.txt output unchanged. (2) semantic §6 kind-of family
+  17→22, status watch → BANNED: MU360 ×2 ("sound like the kind of
+  place" @MouteiM36287 + "is the kind of ending" @daisylusalita,
+  QA 20,247) and MU362 ×2 (QA 20,349, ruling confirmed QA 20,320)
+  both fired the ≥2-in-a-batch rule; 4 replies to the delete queue
+  (user ruling pending). "sound like the kind of" counts in the family
+  but the script does not match it yet (1 example, pending a second).
+  (3) semantic §6 part-that family 15→17: MU353 @Ifanyima "the clean
+  house is the part I'd happily give up a lie-in to keep" + MU362
+  @HarrisDebo93039 "Drag is the part the render skips", both
+  that-elided, each within the 1/batch cap, no case. (4) semantic §5
+  says-everything ×12 (+EN251 @Ministerr "says everything", QA
+  20,100; 9→11 step is QA's running count); "says more about" ×3
+  today (MU351 @icikiwir498078, MU362 @0x_abd, EN267 @natgurl_) still
+  not family wording. (5) Not-tells: "makes the feed feel lighter"
+  (MU364 @sonali99990, QA 20,409) is a feed-effect evaluation, not an
+  arrival announcement. Watched only, not added: "stayed with me
+  because" skeleton 3/6 in MU363 (QA observation-only, not a case);
+  "landed right at the top of my feed" arrival-bridge analogy #2
+  (EN268 @_spectrexca); sweep-814 same-post detail reuse in 6 replies
+  (one target post, not a cross-batch template); honestly 12→13
+  (MU360 @OonaFreckles, within ≤1/batch cap); tbh tail ×1 (EN269);
+  that's-tail 0 today (family stays 6); post 260's "that's already
+  one win" is mid-post, not a closing tail. Chinese-line families
+  (引述桥 CN194 ×2, 「再说」×2, 「（再/回）来看看」) are out of scope
+  for this English skill.
 - 2026-12-07 — Daily update from 2026-12-07 production evidence (QA ledger
   19,700–20,031; EN225–EN247, MU331–MU347, sweep batch 2, posts 249–253):
   (1) script `quote-bridge-variant` now matches contracted forms —
