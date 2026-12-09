@@ -48,7 +48,8 @@ the same tail shape.
   "that's the part that actually matters" — 5 instances 2026-12-06,
   first 3 in one batch, QA observation family, not a case;
   +1 on 2026-12-07, family now 6: MU334 @joao_jr_oficial
-  "and thats the boring part").
+  "and thats the boring part"). 0 new instances on 2026-12-09,
+  family stays 6.
   Fix: end on the detail; cut the verdict.
 - Label: `says-everything-repeat` when ≥2 replies in a batch repeat the
   "X says it all / says everything / tells you everything" verdict
@@ -68,7 +69,24 @@ the same tail shape.
   "says more about the hands that raised you than any caption
   could" (neighbor observation #1, QA 20,101), MU362 @0x_abd
   "says more about sentiment than about the chart" (QA 20,349),
-  EN267 @natgurl_ (QA 20,354).
+  EN267 @natgurl_ (QA 20,354). 0 new instances on 2026-12-09,
+  family stays 12.
+- Label: `stick-with-me-repeat` when ≥2 replies in a batch repeat the
+  "X stayed / stuck / sticks with me" resonance verdict ("stayed with
+  me because…" ×3 in MU363 on 2026-12-08, QA observation-only, not a
+  case; +4 on 2026-12-09, family now 7: EN277 @vjkumar411 "stuck with
+  me" (reply 2130449518672134164, fragment quoted in the execution
+  report); EN280 @PramestiHilya "made that clip stick with me"
+  (reply 2130495849285505467); MU376 @NguynThmzv0e "will stick with
+  me longer than the lesson" (reply 2130500102246772817); MU365
+  @vanheneth "The line about drowning in options stuck with me,
+  since the AI giving us more choices is exactly what makes deciding
+  harder, not easier." (reply 2130311754425250088, posted 2026-12-08
+  22:41, surfaced via 补链 2026-12-09 01:35)). Observation family, no
+  case — QA notes each instance as observation only. The verb varies
+  (stayed/stuck/stick) and the frame can sit mid-sentence; count the
+  frame, not the position.
+  Fix: say what was actually seen; cut the verdict.
 - The script layer does not count these tails: "that's…" and "says
   everything" are everyday speech, and a regex would fire on genuine
   human text. Count them here, by hand, per batch.
@@ -85,7 +103,8 @@ Two frame families the script counts (grade F, watch only); judge the
 batch count here, against the QA rulings below. One instance is ordinary
 speech — the tell is repetition inside one batch.
 - Label: `is-the-kind-of-repeat` — "is / that's the … kind of …"
-  (family 22 as of 2026-12-08; MU345 put 3 in one batch, the highest
+  (family 22 as of 2026-12-08; 0 new instances on 2026-12-09, family
+  stays 22; MU345 put 3 in one batch, the highest
   single-batch density on record: @LoX773 "that's the kind of sunday
   that makes the slow start easy to forget", @HReagash "is the kind of
   advice that actually sticks", @mrtimo221476 "is the kind of upset
@@ -109,11 +128,18 @@ speech — the tell is repetition inside one batch.
   script does not match it yet, pending a second example); bare "that
   kind of" without is does not. "its own kind of healing" (EN239
   @natalie87877981) and plural "very different kinds of bad news"
-  (EN239 @Katakatahatiind) are not the form.
+  (EN239 @Katakatahatiind) are not the form. "the best kind of +
+  noun" as a bare superlative noun phrase is not the form — EN272
+  @kaypresso "a tuesday with no classes on it is the best kind of
+  free day to just be online" (QA 20,508, ruled non-violation: "best
+  kind of 名词短语", not the "is the kind of … that" skeleton;
+  family stays 22). The script still matches it (F watch only) —
+  judge by hand.
   Fix: rewrite the repeats so each reply starts from the specific
   detail it answers.
 - Label: `is-the-part-that-repeat` — "is / thats the part that …"
-  (family 17 as of 2026-12-08: core 9 + variant 8. The 8 variants:
+  (family 17 as of 2026-12-08: core 9 + variant 8. 0 new instances
+  on 2026-12-09, family stays 17. The 8 variants:
   EN227 @AmitNationlist "is the part that stings most", EN228
   @mafftopia "is the part that should worry everyone", MU334
   @ShetolIslam "is the part that makes…", EN229 @puppet0582 "is the

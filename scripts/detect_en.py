@@ -52,7 +52,7 @@ PATTERNS = [
     ("quote-bridge-variant", "F",
      re.compile(r"\b(is|that'?s) (exactly )?the (\w+ )?kind of\b|\b(is|that'?s) the part\b", re.I),
      "quote-bridge variant: 'is/that's the … kind of' / 'is/that's the part (that) …' (watch: batch-level repetition is the tell)",
-     "No fix per instance. Flag only when a batch repeats the frame. Counting rule (QA, 2026-12-07/08): 'that's the kind of' counts, is contracted; 'is exactly the kind of' counts (adverb intervenes; MU353/MU362, 2026-12-08); bare 'that kind of', 'its own kind of', plural 'kinds of' do not. 'sound(s) like the … kind of' counts in the family per QA 20,247 but the script does not match it yet (1 example, pending a second). 'is/thats the part' counts anywhere in the line, max 1 per batch; the relative 'that' may be elided ('thats the part nobody puts…')."),
+     "No fix per instance. Flag only when a batch repeats the frame. Counting rule (QA, 2026-12-07/08): 'that's the kind of' counts, is contracted; 'is exactly the kind of' counts (adverb intervenes; MU353/MU362, 2026-12-08); bare 'that kind of', 'its own kind of', plural 'kinds of' do not. 'sound(s) like the … kind of' counts in the family per QA 20,247 but the script does not match it yet (1 example, pending a second). 'the best kind of + noun' is NOT the form (EN272 @kaypresso, QA 20,508) — a superlative noun phrase, not the frame; the script still matches it, judge by hand. 'is/thats the part' counts anywhere in the line, max 1 per batch; the relative 'that' may be elided ('thats the part nobody puts…')."),
     ("tbh-tail", "F",
      re.compile(r"\btbh[.!]?\s*$", re.I),
      "tbh tail (watch: batch-level repetition is the tell, one instance is fine)",

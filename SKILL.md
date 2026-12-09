@@ -40,14 +40,14 @@ Grades: A = mechanical pattern, propose fix by default. B = strong
 short-form tell, propose fix with the located example. F = fingerprint /
 watch item, report only (batch-level repetition is what makes F items real).
 
-Catalog (v4, 2026-12-08): not-X-but-Y and it's-not-just families, em dash, stock filler
+Catalog (v5, 2026-12-09): not-X-but-Y and it's-not-just families, em dash, stock filler
 lexicon (delve, tapestry, landscape, testament to, in today's fast-paced
 world…), hollow transition openers, generic cheer openers, quote-bridge
 frames ("the part about…", "…is the best part") and their variants
 ("is/that's the … kind of" incl. "is exactly the kind of" — script
 matches since 2026-12-08 — and "sound(s) like the … kind of", counted
-semantically only; "is/thats the part that …" — watch only, incl.
-contracted and that-elided forms), tbh tails (watch only), honestly repetition
+semantically only; "the best kind of + noun" is excluded, QA 20,508;
+"is/thats the part that …" — watch only, incl. contracted and that-elided forms), tbh tails (watch only), honestly repetition
 (watch only), summary/toast tails, tricolon candidates, intensifier
 stacking, that/those openers (watch only). The "is the … kind of" family
 is now BANNED (two phrase-block cases on 2026-12-08, MU360/MU362).
@@ -56,7 +56,8 @@ is now BANNED (two phrase-block cases on 2026-12-08, MU360/MU362).
 
 Judge candidates against `references/semantic-criteria-en.md`: skeleton
 reuse across a batch, hollow agreement, abstract tricolons, uniform rhythm,
-closing-verdict tails ("that's…" / "says it all" families, batch check).
+closing-verdict tails ("that's…" / "says it all" / "stick with me"
+families, batch check).
 Closed labels only; unsure → fallback label; keep the per-item record.
 
 ## Example house integration (one team's style rules, on top of detection)
@@ -82,6 +83,41 @@ treat it as an example to adapt, not as part of the method:
 
 ## Changelog
 
+- 2026-12-09 — Daily update from 2026-12-09 production evidence (QA ledger
+  20,454–20,772; EN271–EN286, MU365–MU382, CN208–CN222, posts 262–267;
+  sweep finals 661–813, 815–913 still unreturned, no new human samples):
+  (1) semantic §5 new label `stick-with-me-repeat` — "X stayed / stuck /
+  sticks with me" resonance verdict, family 7: 3 in MU363 on 2026-12-08
+  ("stayed with me because", QA observation-only) + 4 today (EN277
+  @vjkumar411 "stuck with me", reply 2130449518672134164; EN280
+  @PramestiHilya "made that clip stick with me", reply
+  2130495849285505467; MU376 @NguynThmzv0e "will stick with me longer
+  than the lesson", reply 2130500102246772817; MU365 @vanheneth "The
+  line about drowning in options stuck with me, since the AI giving us
+  more choices is exactly what makes deciding harder, not easier.",
+  reply 2130311754425250088, posted 2026-12-08 22:41, surfaced via 补链
+  2026-12-09 01:35). Threshold ≥2/batch; observation family, no case —
+  QA notes each instance as observation only. (2) semantic §6 kind-of
+  exclusion + script hint: "the best kind of + noun" as a bare
+  superlative noun phrase is not the form — EN272 @kaypresso "a
+  tuesday with no classes on it is the best kind of free day to just
+  be online" (QA 20,508, ruled non-violation, family stays 22); the
+  script still matches it (F watch only), judge by hand. (3) honestly
+  13→15: MU365 @PinpinEats "is honestly the most relatable plot armor
+  ever" (QA 20,467, 1 in batch, within cap) + EN280 ×1, no case.
+  (4) Watched only, not added: "Haha" opener ×3 in MU365 continuation
+  window (QA 20,467/20,469 — repeat-opener observation, "Haha" not a
+  banned family, not in delete queue; covered by §1 skeleton-repeat);
+  "[eval], since [reason]" bridge 3/3 in MU365 front window (@Larkvi,
+  @ToiLaAi258, @vanheneth, surfaced via 补链 2026-12-09 01:30–01:35,
+  QA 20,488 passed 6/6 without flagging it — §1 skeleton-repeat
+  observation, single batch so far). (5) No change: kind-of stays 22
+  (BANNED), part-that stays 17, says-everything stays 12, thats-tail
+  stays 6, tbh tails 0 today (the 9 "tbh" hits in results are the
+  handle @rajatbh316), "says more about" 0 today. Posts 262–267 clean
+  (265's "three restaurants, two group polls, one person…" is a
+  concrete tricolon, §3 human). Chinese-line families are out of scope
+  for this English skill.
 - 2026-12-08 — Daily update from 2026-12-08 production evidence (QA ledger
   20,032–20,413; EN248–EN270, MU348–MU365, sweep 814 final 48, mentions
   sweep 22/22, posts 259–260):
