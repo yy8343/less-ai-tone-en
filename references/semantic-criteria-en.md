@@ -12,6 +12,14 @@ that is the single strongest AI tell in short-form work.
 - Fix: rewrite the repeats so each reply starts from the specific detail it
   answers. Do not rotate in a different stock skeleton; that is the same
   disease with new paint.
+- Worked case, that-opener: the script's F `that-those-opener` is this
+  check's counter. MU380 put 3 "That …" openers in one batch on
+  2026-12-09 (observation, no case); MU391 repeated it on 2026-12-10 —
+  4 English replies opening "That", sentence-initial capital included
+  (QA 21,912, fixed-opener relapse, next batch must rotate). ≥3 in a
+  batch is the label; 2 in a batch (MU387/MU388/EN294 on 2026-12-10)
+  is watch only. The capital also breaks the lowercase house style,
+  which makes the repeat visible at a glance.
 
 ## 2. Hollow agreement
 A reply that only agrees ("so true", "this.", "exactly") without adding a
@@ -20,6 +28,24 @@ concrete detail from the other person's post.
   target post.
 - Fix: keep the warmth, add one specific detail. Pure praise still gets a
   reply (house rule), but it must touch something real in their post.
+- Label: `echo-paraphrase` when the reply restates the target post's own
+  claim in near-same words and order and adds nothing of the replier's —
+  the mirror image of `hollow` (all detail, none of it new). Three
+  instances on 2026-12-10: EN294 @Gwen_EVra, target "Paying full price
+  for something and seeing it go on sale the very next day is a specific
+  kind of heartbreak", reply "paying full price only to see it on sale
+  the very next day stings in a way nothing else does." (QA 21,792,
+  delete-queue candidate 23); MU389 @TheAmazeX, first sentence near-
+  transcribed plus second point reworded, one added frame "is a gift"
+  (QA 21,807, observation only); EN295 @papodebolabr, near the post's
+  gist with only "escape" added (QA 21,847, observation only).
+  Grading follows QA's line: zero added content is candidate-grade;
+  one genuine framing layer downgrades it to observation. Reusing a
+  phrase or the post's time structure and then adding an original
+  reaction is not echo — the added reaction is the reply.
+- Fix: answer from a detail the post did not already state, or from
+  your own adjacent experience; if there is nothing to add, a short
+  warm line beats a paraphrase.
 
 ## 3. Abstract tricolon
 Script flags "X, Y, and Z". Judge the items: concrete things (eggs, keys,
@@ -48,7 +74,7 @@ the same tail shape.
   "that's the part that actually matters" — 5 instances 2026-12-06,
   first 3 in one batch, QA observation family, not a case;
   +1 on 2026-12-07, family now 6: MU334 @joao_jr_oficial
-  "and thats the boring part"). 0 new instances on 2026-12-09,
+  "and thats the boring part"). 0 new instances on 2026-12-09/10,
   family stays 6.
   Fix: end on the detail; cut the verdict.
 - Label: `says-everything-repeat` when ≥2 replies in a batch repeat the
@@ -64,13 +90,15 @@ the same tail shape.
   +1 on 2026-12-08, family now 12: EN251 @Ministerr "says
   everything" (QA 20,100, observation only; the 9→11 step is QA's
   running count, instances not itemized in this run's scope).
-  "says more about X than Y" is still not family wording — 3 more
+  +1 on 2026-12-10, family now ~13 (results count): EN290 third reply
+  (@Only_micha4l, reply 2130862012007854231) ends "really says it
+  all", observation only. "says more about X than Y" is still not family wording — 3 more
   instances on 2026-12-08, all ruled out: MU351 @icikiwir498078
   "says more about the hands that raised you than any caption
   could" (neighbor observation #1, QA 20,101), MU362 @0x_abd
   "says more about sentiment than about the chart" (QA 20,349),
   EN267 @natgurl_ (QA 20,354). 0 new instances on 2026-12-09,
-  family stays 12.
+  family stays 12 (before the 2026-12-10 instance above).
 - Label: `stick-with-me-repeat` when ≥2 replies in a batch repeat the
   "X stayed / stuck / sticks with me" resonance verdict ("stayed with
   me because…" ×3 in MU363 on 2026-12-08, QA observation-only, not a
@@ -85,7 +113,10 @@ the same tail shape.
   22:41, surfaced via 补链 2026-12-09 01:35)). Observation family, no
   case — QA notes each instance as observation only. The verb varies
   (stayed/stuck/stick) and the frame can sit mid-sentence; count the
-  frame, not the position.
+  frame, not the position. 0 new instances on 2026-12-10, family
+  stays 7. (MU385's "is the kind of kindness that stays with you"
+  is second-person resonance inside the kind-of frame, counted in §6,
+  not here.)
   Fix: say what was actually seen; cut the verdict.
 - The script layer does not count these tails: "that's…" and "says
   everything" are everyday speech, and a regex would fire on genuine
@@ -103,8 +134,12 @@ Two frame families the script counts (grade F, watch only); judge the
 batch count here, against the QA rulings below. One instance is ordinary
 speech — the tell is repetition inside one batch.
 - Label: `is-the-kind-of-repeat` — "is / that's the … kind of …"
-  (family 22 as of 2026-12-08; 0 new instances on 2026-12-09, family
-  stays 22; MU345 put 3 in one batch, the highest
+  (family 24 as of 2026-12-10: 22 as of 2026-12-08, 0 on 2026-12-09,
+  +2 singles on 2026-12-10 — MU385 @CACAa807 "is the kind of kindness
+  that stays with you" (22→23, delete-queue candidate 17) and EN292
+  @Mr_IrfanM "is the kind of debate" (23→24, candidate 18); each
+  single in its batch, so no new phrase-block case, but the banned
+  frame is still recurring at ~2/day; MU345 put 3 in one batch, the highest
   single-batch density on record: @LoX773 "that's the kind of sunday
   that makes the slow start easy to forget", @HReagash "is the kind of
   advice that actually sticks", @mrtimo221476 "is the kind of upset
@@ -133,13 +168,13 @@ speech — the tell is repetition inside one batch.
   @kaypresso "a tuesday with no classes on it is the best kind of
   free day to just be online" (QA 20,508, ruled non-violation: "best
   kind of 名词短语", not the "is the kind of … that" skeleton;
-  family stays 22). The script still matches it (F watch only) —
+  family count unchanged by that instance). The script still matches it (F watch only) —
   judge by hand.
   Fix: rewrite the repeats so each reply starts from the specific
   detail it answers.
 - Label: `is-the-part-that-repeat` — "is / thats the part that …"
   (family 17 as of 2026-12-08: core 9 + variant 8. 0 new instances
-  on 2026-12-09, family stays 17. The 8 variants:
+  on 2026-12-09/10, family stays 17. The 8 variants:
   EN227 @AmitNationlist "is the part that stings most", EN228
   @mafftopia "is the part that should worry everyone", MU334
   @ShetolIslam "is the part that makes…", EN229 @puppet0582 "is the

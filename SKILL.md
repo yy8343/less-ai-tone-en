@@ -40,7 +40,7 @@ Grades: A = mechanical pattern, propose fix by default. B = strong
 short-form tell, propose fix with the located example. F = fingerprint /
 watch item, report only (batch-level repetition is what makes F items real).
 
-Catalog (v5, 2026-12-09): not-X-but-Y and it's-not-just families, em dash, stock filler
+Catalog (v6, 2026-12-10): not-X-but-Y and it's-not-just families, em dash, stock filler
 lexicon (delve, tapestry, landscape, testament to, in today's fast-paced
 world…), hollow transition openers, generic cheer openers, quote-bridge
 frames ("the part about…", "…is the best part") and their variants
@@ -55,7 +55,9 @@ is now BANNED (two phrase-block cases on 2026-12-08, MU360/MU362).
 ## Layer 2 — semantic pass
 
 Judge candidates against `references/semantic-criteria-en.md`: skeleton
-reuse across a batch, hollow agreement, abstract tricolons, uniform rhythm,
+reuse across a batch (incl. that-opener repeats, counted by the script's
+F pattern), hollow agreement and its mirror echo-paraphrase (restating
+the target post with nothing added), abstract tricolons, uniform rhythm,
 closing-verdict tails ("that's…" / "says it all" / "stick with me"
 families, batch check).
 Closed labels only; unsure → fallback label; keep the per-item record.
@@ -83,6 +85,39 @@ treat it as an example to adapt, not as part of the method:
 
 ## Changelog
 
+- 2026-12-10 — Daily update from 2026-12-10 production evidence (QA ledger
+  20,803–21,928; EN287–EN296, MU383–MU392, CN223–CN230, posts 269–272;
+  sweep finals still unreturned, no new human samples):
+  (1) semantic §2 new label `echo-paraphrase` — reply restates the target
+  post with nothing added, 3 instances today: EN294 @Gwen_EVra
+  "paying full price only to see it on sale the very next day stings
+  in a way nothing else does." vs the post's own wording (QA 21,792,
+  delete-queue candidate 23, zero added content); MU389 @TheAmazeX
+  near-transcription + "is a gift" frame (QA 21,807, observation);
+  EN295 @papodebolabr near-gist + "escape" (QA 21,847, observation).
+  QA's grading encoded: zero added = candidate-grade, one framing
+  layer = observation; phrase reuse + original reaction is not echo.
+  (2) semantic §1 that-opener worked case: MU380 3× "That …" on
+  2026-12-09 + MU391 4× capital-"That" English openers today
+  (QA 21,912, fixed-opener relapse); ≥3/batch = `skeleton-repeat`,
+  2/batch watch only (MU387/MU388/EN294 today). Script already counts
+  it (F `that-those-opener`, case-insensitive — verified), no script
+  change. (3) semantic §6 kind-of family 22→24: MU385 @CACAa807
+  "is the kind of kindness that stays with you" (candidate 17) +
+  EN292 @Mr_IrfanM "is the kind of debate" (candidate 18), singles,
+  no new phrase-block case; banned frame still recurring ~2/day.
+  (4) semantic §5 says-everything ~13 (+EN290 @Only_micha4l tail
+  "really says it all", observation). No change: part-that stays 17,
+  stick-with-me stays 7, thats-tail stays 6, honestly 0 today (team
+  count holds 13; this file's 15 from 2026-12-09 counts two singles
+  the team count does not — discrepancy noted, not reconciled),
+  tbh tails 0. Watched only, not added: EN291 "really does/do/is"
+  3/6 in one batch (ordinary intensifier, QA did not flag);
+  "sounds/looks like…" and "is a … way to…" pairs inside single
+  batches (MU387/MU388). Posts 269–272 clean; 271's "not supposed
+  to be an ice cream night but…" is narrative contrast carrying real
+  information, not the not-X-but-Y tell. Chinese-line echo candidate
+  (CN228 @yonggandexin21) is out of scope for this English skill.
 - 2026-12-09 — Daily update from 2026-12-09 production evidence (QA ledger
   20,454–20,772; EN271–EN286, MU365–MU382, CN208–CN222, posts 262–267;
   sweep finals 661–813, 815–913 still unreturned, no new human samples):
