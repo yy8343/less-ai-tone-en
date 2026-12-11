@@ -19,7 +19,24 @@ that is the single strongest AI tell in short-form work.
   (QA 21,912, fixed-opener relapse, next batch must rotate). ≥3 in a
   batch is the label; 2 in a batch (MU387/MU388/EN294 on 2026-12-10)
   is watch only. The capital also breaks the lowercase house style,
-  which makes the repeat visible at a glance.
+  which makes the repeat visible at a glance. Recurred 2026-12-11:
+  EN310 put 3 "that …" openers in one batch again (behind the
+  @mention prefix, which the script now skips); EN300/EN327 had 2
+  each in a 10-batch sample. Capital openers clustered in the early
+  MU batches the same day (MU397/MU398: all 4 sampled English
+  replies capital-initial; QA logged 11 sentence-initial-capital
+  observations across the day, EN batches all-lowercase).
+- Worked case, makes-feel: "[detail] makes/made [scene] feel
+  [verdict]" — 11 of 43 English replies in a 10-batch sample on
+  2026-12-11, 3 in EN310 alone ("makes the happy friday greeting
+  feel extra bright", "makes that short morning video feel
+  gentle", "makes the ocean morning greeting feel calm"), 2 each
+  in EN327/MU423; "feel extra bright/calm/cozy/warm" ×4. The
+  script counts it (F `makes-feel`); ≥3 in a batch is
+  `skeleton-repeat`, 2 is watch only. "makes me/you/us feel …"
+  is a personal reaction, not the skeleton, and does not match.
+  Fix: react to the detail itself; do not grade how it makes the
+  scene feel.
 
 ## 2. Hollow agreement
 A reply that only agrees ("so true", "this.", "exactly") without adding a
@@ -74,7 +91,7 @@ the same tail shape.
   "that's the part that actually matters" — 5 instances 2026-12-06,
   first 3 in one batch, QA observation family, not a case;
   +1 on 2026-12-07, family now 6: MU334 @joao_jr_oficial
-  "and thats the boring part"). 0 new instances on 2026-12-09/10,
+  "and thats the boring part"). 0 new instances on 2026-12-09/10/11 (2026-12-11: QA + 10-batch sample),
   family stays 6.
   Fix: end on the detail; cut the verdict.
 - Label: `says-everything-repeat` when ≥2 replies in a batch repeat the
@@ -92,7 +109,10 @@ the same tail shape.
   running count, instances not itemized in this run's scope).
   +1 on 2026-12-10, family now ~13 (results count): EN290 third reply
   (@Only_micha4l, reply 2130862012007854231) ends "really says it
-  all", observation only. "says more about X than Y" is still not family wording — 3 more
+  all", observation only. +1 on 2026-12-11, family now ~14:
+  MU397 @moonstacker0 "The crowd packed at the $9.5 door while the
+  $3.5 shop sits empty says it all." (QA observation only).
+  "says more about X than Y" is still not family wording — 3 more
   instances on 2026-12-08, all ruled out: MU351 @icikiwir498078
   "says more about the hands that raised you than any caption
   could" (neighbor observation #1, QA 20,101), MU362 @0x_abd
@@ -113,7 +133,7 @@ the same tail shape.
   22:41, surfaced via 补链 2026-12-09 01:35)). Observation family, no
   case — QA notes each instance as observation only. The verb varies
   (stayed/stuck/stick) and the frame can sit mid-sentence; count the
-  frame, not the position. 0 new instances on 2026-12-10, family
+  frame, not the position. 0 new instances on 2026-12-10/11, family
   stays 7. (MU385's "is the kind of kindness that stays with you"
   is second-person resonance inside the kind-of frame, counted in §6,
   not here.)
@@ -134,7 +154,7 @@ Two frame families the script counts (grade F, watch only); judge the
 batch count here, against the QA rulings below. One instance is ordinary
 speech — the tell is repetition inside one batch.
 - Label: `is-the-kind-of-repeat` — "is / that's the … kind of …"
-  (family 24 as of 2026-12-10: 22 as of 2026-12-08, 0 on 2026-12-09,
+  (family 24 as of 2026-12-11: 22 as of 2026-12-08, 0 on 2026-12-09, 0 in QA cases and a 10-batch sample on 2026-12-11,
   +2 singles on 2026-12-10 — MU385 @CACAa807 "is the kind of kindness
   that stays with you" (22→23, delete-queue candidate 17) and EN292
   @Mr_IrfanM "is the kind of debate" (23→24, candidate 18); each
@@ -173,8 +193,11 @@ speech — the tell is repetition inside one batch.
   Fix: rewrite the repeats so each reply starts from the specific
   detail it answers.
 - Label: `is-the-part-that-repeat` — "is / thats the part that …"
-  (family 17 as of 2026-12-08: core 9 + variant 8. 0 new instances
-  on 2026-12-09/10, family stays 17. The 8 variants:
+  (family 18 as of 2026-12-11: core 9 + variant 9. 0 new instances
+  on 2026-12-09/10; +1 on 2026-12-11 — EN327 @sensationalmo4u
+  "taking total responsibility for my attitude is the part i
+  needed to hear today" (that elided, QA observation, single in
+  batch, within the 1/batch cap, no case). The 8 variants:
   EN227 @AmitNationlist "is the part that stings most", EN228
   @mafftopia "is the part that should worry everyone", MU334
   @ShetolIslam "is the part that makes…", EN229 @puppet0582 "is the

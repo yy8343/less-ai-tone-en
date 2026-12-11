@@ -40,7 +40,7 @@ Grades: A = mechanical pattern, propose fix by default. B = strong
 short-form tell, propose fix with the located example. F = fingerprint /
 watch item, report only (batch-level repetition is what makes F items real).
 
-Catalog (v6, 2026-12-10): not-X-but-Y and it's-not-just families, em dash, stock filler
+Catalog (v7, 2026-12-11): not-X-but-Y and it's-not-just families, em dash, stock filler
 lexicon (delve, tapestry, landscape, testament to, in today's fast-paced
 world…), hollow transition openers, generic cheer openers, quote-bridge
 frames ("the part about…", "…is the best part") and their variants
@@ -49,7 +49,8 @@ matches since 2026-12-08 — and "sound(s) like the … kind of", counted
 semantically only; "the best kind of + noun" is excluded, QA 20,508;
 "is/thats the part that …" — watch only, incl. contracted and that-elided forms), tbh tails (watch only), honestly repetition
 (watch only), summary/toast tails, tricolon candidates, intensifier
-stacking, that/those openers (watch only). The "is the … kind of" family
+stacking, that/those openers (watch only, @mention prefix skipped),
+makes/made … feel … skeleton (watch only). The "is the … kind of" family
 is now BANNED (two phrase-block cases on 2026-12-08, MU360/MU362).
 
 ## Layer 2 — semantic pass
@@ -59,7 +60,7 @@ reuse across a batch (incl. that-opener repeats, counted by the script's
 F pattern), hollow agreement and its mirror echo-paraphrase (restating
 the target post with nothing added), abstract tricolons, uniform rhythm,
 closing-verdict tails ("that's…" / "says it all" / "stick with me"
-families, batch check).
+families, batch check), makes-feel skeleton repeats.
 Closed labels only; unsure → fallback label; keep the per-item record.
 
 ## Example house integration (one team's style rules, on top of detection)
@@ -85,6 +86,36 @@ treat it as an example to adapt, not as part of the method:
 
 ## Changelog
 
+- 2026-12-11 — Daily update from 2026-12-11 production evidence (QA ledger
+  21,948–22,121; EN300–EN340, MU396–MU424, posts 274–278; sweep
+  cloud-blocked zero ops, no human samples. Evidence note: results/QA
+  carried reply IDs only today, no reply text, so 10 batches
+  (EN300/310/320/327/337, MU397/398/410/420/423; 57 replies, 43
+  English, 1 Fx 404) were read back by ID — counts below are that
+  sample plus QA cases, not a full-day census):
+  (1) script +F `makes-feel` — "[detail] makes/made [scene] feel
+  [verdict]" skeleton, 11/43 sampled English replies, 3 in EN310
+  alone ("makes the happy friday greeting feel extra bright" etc.),
+  "feel extra bright/calm/cozy/warm" ×4; "makes me/you/us feel"
+  excluded as personal reaction. Semantic §1 worked case added;
+  ≥3/batch = `skeleton-repeat`. (2) script `that-those-opener` now
+  skips leading @mentions — posted replies carry the mention
+  prefix and the old regex missed every one; EN310 again put 3
+  "that …" openers in one batch (EN300/EN327 2 each). Capital
+  openers clustered MU397/MU398 (4/4 sampled English replies;
+  QA 11 sentence-initial-capital observations today, EN
+  all-lowercase). (3) semantic §5 says-everything ~13→~14 (MU397
+  @moonstacker0 "…says it all", QA observation); §6 part-that
+  17→18 (EN327 @sensationalmo4u "is the part i needed to hear
+  today", QA observation, within cap). No change: kind-of 0 in QA
+  cases and sample (family stays 24, banned), thats-tail/stick-
+  with-me/honestly/tbh 0 in sample and QA. Watched only, not
+  added: "good morning" opener 3/6 in EN320 + 2 in EN337
+  (greeting-post mirroring, QA did not flag); "is exactly …" ×2
+  singles (EN300/MU423); "looks/sounds like" ×3 singles across
+  batches. Posts 274–278 clean. Verified: sample-input.txt output
+  counts unchanged; sampled replies score makes-feel 11,
+  quote-bridge-variant 1, matching hand counts.
 - 2026-12-10 — Daily update from 2026-12-10 production evidence (QA ledger
   20,803–21,928; EN287–EN296, MU383–MU392, CN223–CN230, posts 269–272;
   sweep finals still unreturned, no new human samples):
