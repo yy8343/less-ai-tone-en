@@ -40,7 +40,7 @@ Grades: A = mechanical pattern, propose fix by default. B = strong
 short-form tell, propose fix with the located example. F = fingerprint /
 watch item, report only (batch-level repetition is what makes F items real).
 
-Catalog (v7, 2026-12-11): not-X-but-Y and it's-not-just families, em dash, stock filler
+Catalog (v8, 2026-12-12): not-X-but-Y and it's-not-just families, em dash, stock filler
 lexicon (delve, tapestry, landscape, testament to, in today's fast-paced
 world…), hollow transition openers, generic cheer openers, quote-bridge
 frames ("the part about…", "…is the best part") and their variants
@@ -50,7 +50,7 @@ semantically only; "the best kind of + noun" is excluded, QA 20,508;
 "is/thats the part that …" — watch only, incl. contracted and that-elided forms), tbh tails (watch only), honestly repetition
 (watch only), summary/toast tails, tricolon candidates, intensifier
 stacking, that/those openers (watch only, @mention prefix skipped),
-makes/made … feel … skeleton (watch only). The "is the … kind of" family
+makes/made … feel … skeleton (watch only), way-to-start verdict skeleton ("is a [adj] way to start/greet the day/morning", watch only). The "is the … kind of" family
 is now BANNED (two phrase-block cases on 2026-12-08, MU360/MU362).
 
 ## Layer 2 — semantic pass
@@ -86,6 +86,53 @@ treat it as an example to adapt, not as part of the method:
 
 ## Changelog
 
+- 2026-12-12 — Daily update from 2026-12-12 production evidence (QA ledger
+  22,144–22,314, no tone cases today, one capital observation EN483;
+  EN344–EN556, MU428–MU460 final reports to 12:39 Taipei, later batches
+  unadopted with no reply IDs in results; posts 279–284; sweep formal
+  finals still cloud-blocked, sweep clearances in results. Evidence
+  note: results/QA carried reply IDs only, so a stratified sample was
+  read back by ID — intact MU428/EN345/MU433/MU449/MU456/MU460,
+  consecutive runs EN380–EN389/EN481–EN490/EN525–EN534 incl.
+  intervening MU batches, all sweep-clearance IDs, posts 279–284:
+  122 IDs, 105 read, 17 Fx 404 (several ledger IDs are rounded),
+  81 English replies + 6 posts; human check: 25 replies under posts
+  279–284, 23 English):
+  (1) script +F `way-to-start` — "[detail] is a [adj] way to
+  start/greet the day/morning", 4/81 sampled English replies
+  (MU449 @AT__ETH1 "a sweet way to start the day", EN527
+  @pereerewealth "a bright way to greet the morning", EN529
+  @MasoomA79289624 "a fine way to start the day", EN531
+  @Ntalebrian22 "a kind way to start the morning"), 3 inside the
+  consecutive singleton run EN527–EN531 in ~12 minutes, 0/23 human
+  replies. Semantic §1 worked case added; ≥3 in a batch or short
+  consecutive run = `skeleton-repeat`. (2) semantic §6 kind-of
+  human-sample evidence: family stays 24, 0 true-form own instances
+  today (sole own hit MU428 @NSNV_Y_K "is the best kind of fuel",
+  excluded form); human replies used true form once (@vocalmindset
+  "That's the kind of luxury…") and excluded best-kind once
+  (@0xbenz95) — single instance is ordinary speech, script stays
+  F watch, ban is a house repetition rule. (3) semantic §5
+  says-everything ~14→~15 (sweep @netosuto4444 "that face says it
+  all lol"); thats-tail/stick-with-me/part-that 0 in QA + sample.
+  (4) makes-feel recurred at lower density 5/81 (EN345 2/6,
+  feel-extra ×1; one "makes … sound extra warm" watched, not
+  matched); honestly ×3 in sample (EN345 opener + 2 sweep tails,
+  each single in its group, family ~15→~18 sample-based, no case);
+  tbh 0. (5) Not tells, human evidence: "sounds perfect" 3/23
+  human vs 3/81 own, bare "good morning" greeting mirroring —
+  added to semantic Not-tells. Watched only, not added:
+  good/morning openers 10/81 own (greeting mirroring, human
+  sample has it too); "is exactly" ×3 sweep sample (×2 singles
+  2026-12-11); "officially" ×2 replies + post 283; "the whole …"
+  ×4 replies + posts 281/282 but 2/23 human. EN483 capital
+  multi-sentence reply was the sample's only capital opener
+  (house-style break, QA observation; human replies are mostly
+  capital-initial). Posts 279–284 clean (281's couch/leftovers/
+  show tricolon is concrete). Verified: sample-input.txt output
+  counts unchanged; sampled replies score way-to-start 4,
+  makes-feel 5, honestly 3, quote-bridge-variant 1 (excluded
+  best-kind), matching hand counts.
 - 2026-12-11 — Daily update from 2026-12-11 production evidence (QA ledger
   21,948–22,121; EN300–EN340, MU396–MU424, posts 274–278; sweep
   cloud-blocked zero ops, no human samples. Evidence note: results/QA

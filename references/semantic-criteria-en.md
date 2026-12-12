@@ -36,7 +36,24 @@ that is the single strongest AI tell in short-form work.
   `skeleton-repeat`, 2 is watch only. "makes me/you/us feel …"
   is a personal reaction, not the skeleton, and does not match.
   Fix: react to the detail itself; do not grade how it makes the
-  scene feel.
+  scene feel. Recurred 2026-12-12 at lower density: 5 of 81 English
+  replies in the day's sample (EN345 2 of 6), "feel extra" ×1;
+  one "makes … sound extra warm" (sweep, @netosuto4444) is the
+  same grading shape with a different verb — 1 example, watch
+  only, the script does not match it yet.
+- Worked case, way-to-start: "[detail] is a [adj] way to
+  start/greet the day/morning" — 4 of 81 English replies in the
+  2026-12-12 sample (MU449 @AT__ETH1 "that tulip energy is a sweet
+  way to start the day"; EN527 @pereerewealth "a bright way to
+  greet the morning"; EN529 @MasoomA79289624 "a fine way to start
+  the day"; EN531 @Ntalebrian22 "a kind way to start the
+  morning"), 3 of them inside the consecutive singleton run
+  EN527–EN531 within ~12 minutes; 0 of 23 human replies under
+  the day's posts. The script counts it (F `way-to-start`);
+  ≥3 in a batch or short consecutive run is `skeleton-repeat`,
+  2 is watch only. Greeting-post context explains the topic, not
+  the identical verdict frame. Fix: react to the detail itself;
+  do not grade it as a way to start the day.
 
 ## 2. Hollow agreement
 A reply that only agrees ("so true", "this.", "exactly") without adding a
@@ -91,7 +108,7 @@ the same tail shape.
   "that's the part that actually matters" — 5 instances 2026-12-06,
   first 3 in one batch, QA observation family, not a case;
   +1 on 2026-12-07, family now 6: MU334 @joao_jr_oficial
-  "and thats the boring part"). 0 new instances on 2026-12-09/10/11 (2026-12-11: QA + 10-batch sample),
+  "and thats the boring part"). 0 new instances on 2026-12-09/10/11/12 (2026-12-11: QA + 10-batch sample; 2026-12-12: QA + 81-reply sample),
   family stays 6.
   Fix: end on the detail; cut the verdict.
 - Label: `says-everything-repeat` when ≥2 replies in a batch repeat the
@@ -112,6 +129,8 @@ the same tail shape.
   all", observation only. +1 on 2026-12-11, family now ~14:
   MU397 @moonstacker0 "The crowd packed at the $9.5 door while the
   $3.5 shop sits empty says it all." (QA observation only).
+  +1 on 2026-12-12, family now ~15: sweep reply @netosuto4444
+  "that face says it all lol" (sample read-back, QA did not flag).
   "says more about X than Y" is still not family wording — 3 more
   instances on 2026-12-08, all ruled out: MU351 @icikiwir498078
   "says more about the hands that raised you than any caption
@@ -133,7 +152,7 @@ the same tail shape.
   22:41, surfaced via 补链 2026-12-09 01:35)). Observation family, no
   case — QA notes each instance as observation only. The verb varies
   (stayed/stuck/stick) and the frame can sit mid-sentence; count the
-  frame, not the position. 0 new instances on 2026-12-10/11, family
+  frame, not the position. 0 new instances on 2026-12-10/11/12, family
   stays 7. (MU385's "is the kind of kindness that stays with you"
   is second-person resonance inside the kind-of frame, counted in §6,
   not here.)
@@ -154,7 +173,17 @@ Two frame families the script counts (grade F, watch only); judge the
 batch count here, against the QA rulings below. One instance is ordinary
 speech — the tell is repetition inside one batch.
 - Label: `is-the-kind-of-repeat` — "is / that's the … kind of …"
-  (family 24 as of 2026-12-11: 22 as of 2026-12-08, 0 on 2026-12-09, 0 in QA cases and a 10-batch sample on 2026-12-11,
+  (family 24 as of 2026-12-12: 22 as of 2026-12-08, 0 on 2026-12-09, 0 in QA cases and a 10-batch sample on 2026-12-11,
+  0 true-form instances in QA cases and an 81-reply sample on
+  2026-12-12 — the one own hit was the excluded "is the best kind
+  of fuel" (MU428 @NSNV_Y_K). Human-sample check the same day:
+  2 of 23 human replies under the day's posts used the shape,
+  one true form (@vocalmindset "That's the kind of luxury money
+  can't always buy") and one excluded best-kind (@0xbenz95 "are
+  the best kind of plans") — a single instance is ordinary human
+  speech, which is why the script grade stays F watch; the ban
+  above is a house rule about batch repetition, not proof about
+  any one reply,
   +2 singles on 2026-12-10 — MU385 @CACAa807 "is the kind of kindness
   that stays with you" (22→23, delete-queue candidate 17) and EN292
   @Mr_IrfanM "is the kind of debate" (23→24, candidate 18); each
@@ -193,8 +222,9 @@ speech — the tell is repetition inside one batch.
   Fix: rewrite the repeats so each reply starts from the specific
   detail it answers.
 - Label: `is-the-part-that-repeat` — "is / thats the part that …"
-  (family 18 as of 2026-12-11: core 9 + variant 9. 0 new instances
-  on 2026-12-09/10; +1 on 2026-12-11 — EN327 @sensationalmo4u
+  (family 18 as of 2026-12-12: core 9 + variant 9. 0 new instances
+  on 2026-12-09/10 and in QA cases + an 81-reply sample on
+  2026-12-12; +1 on 2026-12-11 — EN327 @sensationalmo4u
   "taking total responsibility for my attitude is the part i
   needed to hear today" (that elided, QA observation, single in
   batch, within the 1/batch cap, no case). The 8 variants:
@@ -239,3 +269,11 @@ speech — the tell is repetition inside one batch.
 - Mid-sentence "that's because…" is not a closing "that's…" tail.
 - The adjective "honest" ("the only honest way") is not the adverb
   "honestly"; only the adverb repeats as a tell.
+- "sounds perfect / sounds like a perfect …" in greeting replies
+  is human mirroring, not a tell by itself: 3 of 23 human replies
+  under the 2026-12-12 posts used it ("Sounds like a perfect
+  night in", "Sounds like a great night to me", "This sounds
+  lovely") against 3 of 81 in the team's own sample. Same for a
+  plain "good morning" opener answering a greeting post (human
+  sample included one bare "Good morning"); judge the frame that
+  follows it, not the greeting.
